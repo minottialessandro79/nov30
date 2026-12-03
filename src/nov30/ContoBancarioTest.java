@@ -17,7 +17,7 @@ public class ContoBancarioTest {
         // metodo per prelevare
         conto.Preleva();
         conto.tassoInteresse = 3;
-        // metodo per chiamare interesse
+        // metodo per chiamare interessi
         conto.Interessi();
 	}
 
